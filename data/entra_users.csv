@@ -1,0 +1,13 @@
+user_id,display_name,account_type,enabled,mfa_registered,role,last_signin_days,department
+U001,James Smith,Member,True,True,User,2,Finance
+U002,Mary Jones,Member,True,False,User,1,HR
+U003,Peter Dube,Member,True,True,Global Administrator,3,IT
+U004,Sarah Brown,Member,True,False,Global Administrator,15,IT
+U005,David Miller,Member,True,True,User,120,Sales
+U006,Guest Partner,Guest,True,False,User,95,External
+U007,Admin Service,Member,True,False,User Administrator,45,IT
+U008,Linda Adams,Member,False,True,User,180,Finance
+U009,Backup Admin,Member,True,True,Global Administrator,90,IT
+U010,Thabo Mokoena,Member,True,True,User,0,Operations
+U011,External Auditor,Guest,True,True,Global Reader,7,External
+U012,Nancy Williams,Member,True,False,Privileged Role Administrator,10,IT
